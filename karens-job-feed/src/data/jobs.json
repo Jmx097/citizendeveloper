@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "title": "Front Desk Coordinator",
+    "company": "Body Blitz Spa",
+    "location": "Toronto, ON (East)",
+    "url": "https://bodyblitzspa.com/careers",
+    "matchScore": 98,
+    "relevanceNote": "Perfect fit: Matches your specific Spa & Front Desk background.",
+    "tags": ["Wellness", "Admin", "High Match"]
+  },
+  {
+    "id": "2",
+    "title": "Sales Associate (Part-Time)",
+    "company": "Aesop",
+    "location": "Toronto, ON (Queen St)",
+    "url": "https://www.aesop.com/ca/en/r/careers",
+    "matchScore": 94,
+    "relevanceNote": "Leverages your high-end customer service and sales skills.",
+    "tags": ["Retail", "Sales", "Boutique"]
+  },
+  {
+    "id": "3",
+    "title": "Studio Host / Sales",
+    "company": "Sweat and Tonic",
+    "location": "Toronto, ON",
+    "url": "https://www.sweatandtonic.com/careers/",
+    "matchScore": 92,
+    "relevanceNote": "Combines hospitality (Smart Serve) with wellness sales.",
+    "tags": ["Fitness", "Hospitality", "Sales"]
+  },
+  {
+    "id": "4",
+    "title": "Wellness Advisor",
+    "company": "Othership",
+    "location": "Toronto, ON",
+    "url": "https://www.othership.us/careers",
+    "matchScore": 96,
+    "relevanceNote": "Trendy wellness brand; fits your event/hostess background perfectly.",
+    "tags": ["Wellness", "Events", "Sales"]
+  }
+]
